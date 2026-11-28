@@ -138,9 +138,17 @@
 .page-work a:focus-visible,
 .page-work button:focus-visible,
 .page-project a:focus-visible,
-.page-project button:focus-visible {
+.page-project button:focus-visible,
+.page-project video:focus-visible,
+.page-project iframe:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
+}
+
+.project-hero video:focus-visible,
+.gallery-item--video video:focus-visible,
+.gallery-item--video iframe:focus-visible {
+  outline-color: var(--brand-ink);
 }
 
 .sr-only {
@@ -624,6 +632,9 @@
 }
 
 .work-card__title a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
   color: var(--ink);
   text-decoration: none;
   transition: color 0.2s ease;

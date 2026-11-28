@@ -1,4 +1,4 @@
-# Michael Morrissey — portfolio site
+# Michael Morrissey - portfolio site
 
 Static site for Michael Morrissey, Belfast-based freelance videographer & photographer.
 

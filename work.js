@@ -284,7 +284,7 @@
         img.className = 'work-card__img';
         img.width = 1200;
         img.height = 800;
-        img.loading = i < 2 ? 'eager' : 'lazy';
+        img.loading = 'lazy';
         img.alt = project.thumbnailAlt || project.title || 'Project image';
 
         if (project.placeholderArtwork || !project.thumbnail) {
