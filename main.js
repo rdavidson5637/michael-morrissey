@@ -67,7 +67,7 @@
     }
   }
 
-  // Hydrate header video reel if real artwork has been flagged ready
+  // Hydrate header video reel: show neutral placeholder poster until real artwork is flagged ready
   function initHeroVideo() {
     var video = document.querySelector('.hero__video');
     if (!video) return;
@@ -79,7 +79,20 @@
         video.setAttribute('src', src);
         video.classList.add('is-ready');
       }
+      return;
     }
+    if (!video.getAttribute('poster')) {
+      video.setAttribute(
+        'poster',
+        makePlaceholderDataUri(
+          video.getAttribute('data-artwork-poster') || 'artwork/reel_poster.jpg',
+          1920,
+          1080,
+          'dark'
+        )
+      );
+    }
+    video.classList.add('is-ready');
   }
 
   // Mobile navigation toggle

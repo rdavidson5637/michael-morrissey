@@ -450,19 +450,23 @@
     });
   }
 
-  // Close mobile navigation on Escape key for keyboard accessibility
-  document.addEventListener('keydown', function (event) {
-    if (event.key !== 'Escape') return;
-    var navLinks = document.getElementById('site-nav-links');
-    var navToggle = document.querySelector('.site-nav__toggle');
-    if (navLinks && navLinks.classList.contains('is-open')) {
-      navLinks.classList.remove('is-open');
-      if (navToggle) {
-        navToggle.setAttribute('aria-expanded', 'false');
-        navToggle.focus();
+  // Fallback Escape handler only if main.js did not initialize navigation
+  if (!document.documentElement.classList.contains('js-enabled')) {
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape') return;
+      var navLinks = document.getElementById('site-nav-links');
+      var navToggle = document.querySelector('.site-nav__toggle');
+      if (navLinks && navLinks.classList.contains('is-open')) {
+        navLinks.classList.remove('is-open');
+        if (navToggle) {
+          navToggle.setAttribute('aria-expanded', 'false');
+          var label = navToggle.querySelector('.site-nav__toggle-label');
+          if (label) label.textContent = 'Menu';
+          navToggle.focus();
+        }
       }
-    }
-  });
+    });
+  }
 
   applyInitialProjectType();
 })();

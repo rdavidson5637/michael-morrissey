@@ -235,6 +235,7 @@
   clip: rect(0, 0, 0, 0);
   clip-path: inset(50%);
   white-space: nowrap;
+  transform: none;
   background: var(--ink);
   color: var(--bg);
   font-size: var(--text-sm);
@@ -727,6 +728,9 @@
 }
 
 .contact-form__fallback a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
   color: var(--ink);
   font-weight: 500;
   text-decoration: underline;
