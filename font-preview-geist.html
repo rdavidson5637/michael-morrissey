@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en-GB" data-font="geist">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Font preview: Geist | Michael Morrissey</title>
+  <meta name="description" content="Internal font preview (Geist) of the Michael Morrissey homepage. Not for indexing.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C201E'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23F6F4EF' font-family='Georgia,serif' font-size='18'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="font-preview.css">
+</head>
+<body id="top" class="has-font-preview">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Michael Morrissey</a>
+      <button
+        class="site-nav__toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav-links"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="site-nav__toggle-label">Menu</span>
+      </button>
+      <nav class="site-nav__nav" aria-label="Primary">
+        <ul class="site-nav__links" id="site-nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. FULL-SCREEN HEADER VIDEO REEL -->
+    <!--
+      MISSING ARTWORK PLACEHOLDER:
+      When Michael supplies artwork/reel.mp4 and artwork/reel_poster.jpg,
+      add src="artwork/reel.mp4" and poster="artwork/reel_poster.jpg" to the <video> below
+      (or set data-artwork-ready="true" on <video>) and remove the .hero__placeholder-tag note.
+    -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'%3E%3Crect width='100%25' height='100%25' fill='%231C201E'/%3E%3Crect x='48' y='48' width='1824' height='984' fill='none' stroke='%23323835' stroke-width='2'/%3E%3C/svg%3E"
+          data-artwork-src="artwork/reel.mp4"
+          data-artwork-poster="artwork/reel_poster.jpg"
+        ></video>
+        <div class="hero__scrim"></div>
+        <p class="hero__placeholder-tag">PLACEHOLDER: artwork/reel.mp4 + artwork/reel_poster.jpg</p>
+      </div>
+
+      <div class="hero__inner" data-parallax-hero>
+        <div class="hero__copy">
+          <p class="hero__kicker">Belfast, Northern Ireland</p>
+          <h1 class="hero__title" id="hero-title">Michael Morrissey</h1>
+          <p class="hero__lead">Event, business and marketing photography &amp; video for organisations across Northern Ireland and beyond</p>
+          <a class="btn-primary" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#about" aria-label="Scroll to About section">
+        <span class="hero__scroll-label">Scroll</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- CONTENT LAYER: scrolls up over the sticky hero video on desktop -->
+    <div class="content-layer">
+      <!-- 2. ABOUT (50/50 split, parallax over reel, auto-advancing 5s crossfade carousel + drafted paragraph) -->
+      <section id="about" class="section section--about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="about__grid reveal" data-reveal>
+            <div
+              class="carousel"
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="Photos of Michael Morrissey at work"
+              data-carousel
+            >
+              <div class="carousel__stage">
+                <figure class="carousel__slide is-active" data-carousel-slide aria-hidden="false">
+                  <img
+                    class="carousel__img"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="PLACEHOLDER: Portrait of Michael Morrissey on location (artwork/about_me_image_1.jpg)"
+                    data-placeholder-image
+                    data-artwork-src="artwork/about_me_image_1.jpg"
+                    data-placeholder-label="artwork/about_me_image_1.jpg"
+                    data-placeholder-tone="light"
+                  >
+                </figure>
+                <figure class="carousel__slide" data-carousel-slide aria-hidden="true">
+                  <img
+                    class="carousel__img"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="PLACEHOLDER: Michael Morrissey filming an event (artwork/about_me_image_2.jpg)"
+                    data-placeholder-image
+                    data-artwork-src="artwork/about_me_image_2.jpg"
+                    data-placeholder-label="artwork/about_me_image_2.jpg"
+                    data-placeholder-tone="light"
+                  >
+                </figure>
+                <figure class="carousel__slide" data-carousel-slide aria-hidden="true">
+                  <img
+                    class="carousel__img"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="PLACEHOLDER: Behind-the-scenes photography session (artwork/about_me_image_3.jpg)"
+                    data-placeholder-image
+                    data-artwork-src="artwork/about_me_image_3.jpg"
+                    data-placeholder-label="artwork/about_me_image_3.jpg"
+                    data-placeholder-tone="light"
+                  >
+                </figure>
+              </div>
+
+              <div class="carousel__controls">
+                <div class="carousel__dots" role="group" aria-label="Choose About photo">
+                  <button
+                    class="carousel__dot is-active"
+                    type="button"
+                    data-carousel-dot="0"
+                    aria-label="Show photo 1 of 3"
+                    aria-current="true"
+                  >
+                    <span class="carousel__dot-visual" aria-hidden="true"></span>
+                  </button>
+                  <button
+                    class="carousel__dot"
+                    type="button"
+                    data-carousel-dot="1"
+                    aria-label="Show photo 2 of 3"
+                    aria-current="false"
+                  >
+                    <span class="carousel__dot-visual" aria-hidden="true"></span>
+                  </button>
+                  <button
+                    class="carousel__dot"
+                    type="button"
+                    data-carousel-dot="2"
+                    aria-label="Show photo 3 of 3"
+                    aria-current="false"
+                  >
+                    <span class="carousel__dot-visual" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <span class="carousel__status" data-carousel-status>1 / 3</span>
+              </div>
+            </div>
+
+            <div class="about__content">
+              <h2 class="section__title" id="about-title">About</h2>
+              <!-- EDITABLE COPY: drafted from Michael's background (<120 words, first person). Review and edit as needed. -->
+              <p class="about__bio">I am a Belfast-based freelance videographer and photographer working with organisations across Belfast, Dublin, London and further afield. I hold a First-Class BA (Hons) in Interactive Media and an MA in Film and Television Production with Distinction from Ulster University, where I also worked as the in-house photographer and videographer for Ulster University Business School. Today I produce event coverage, business content, marketing and social media visuals, and press photography for clients including Ulster University, Food NI, DAERA, FoodCloud and The Oxford Cultural Collective. My focus is straightforward: reliable, creative work delivered quickly so your organisation has imagery and video ready to use straight away.</p>
+              <p class="editable-marker">DRAFT COPY (EDITABLE) - 105 words, ready for Michael's review.</p>
+              <a class="link-arrow" href="contact.html">Discuss a project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SERVICES (Type-led ruled strip of 3: event coverage, business content, press photography) -->
+      <section id="services" class="section section--services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="services__layout">
+            <div class="services__intro">
+              <h2 class="section__title" id="services-title">Services</h2>
+              <p class="services__summary">Photo and video organisations can put straight to work across press, social channels and campaigns.</p>
+            </div>
+
+            <ol class="services__list">
+              <li class="service-row">
+                <span class="service-row__num" aria-hidden="true">01</span>
+                <div class="service-row__body">
+                  <h3 class="service-row__title">Event coverage</h3>
+                  <p class="service-row__desc">Photography and video for conferences, launches, awards, dinners and corporate events, including short recap edits.</p>
+                </div>
+                <a class="link-arrow service-row__link" href="project.html?p=culinary-salons">
+                  See Culinary Salons <span aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+
+              <li class="service-row">
+                <span class="service-row__num" aria-hidden="true">02</span>
+                <div class="service-row__body">
+                  <h3 class="service-row__title">Business content</h3>
+                  <p class="service-row__desc">Promotional videos, behind-the-scenes coverage, team portraits and venue photography for brands and organisations.</p>
+                </div>
+                <a class="link-arrow service-row__link" href="project.html?p=oxford-cultural-collective-scholarship">
+                  See Scholarship Fund <span aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+
+              <li class="service-row">
+                <span class="service-row__num" aria-hidden="true">03</span>
+                <div class="service-row__body">
+                  <h3 class="service-row__title">Press photography</h3>
+                  <p class="service-row__desc">Clear, dependable images supplied on quick turnaround for press releases and media coverage.</p>
+                </div>
+                <a class="link-arrow service-row__link" href="project.html?p=ni-food-strategy-balmoral-show">
+                  See Balmoral Show <span aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TESTIMONIALS (~half height, three clearly marked PLACEHOLDER quotes) -->
+      <section id="testimonials" class="section section--testimonials" aria-labelledby="testimonials-title">
+        <div class="container">
+          <div class="testimonials__header">
+            <h2 class="section__title section__title--light" id="testimonials-title">Client feedback</h2>
+            <p class="testimonials__placeholder-note">PLACEHOLDER QUOTES - Real client testimonials to be supplied by Ryan / Michael.</p>
+          </div>
+
+          <div class="testimonials__grid">
+            <figure class="testimonial">
+              <blockquote class="testimonial__quote">
+                <p>&ldquo;[PLACEHOLDER: Client quote about event coverage, reliability and quick turnaround.]&rdquo;</p>
+              </blockquote>
+              <figcaption class="testimonial__meta">
+                <span class="testimonial__name">[PLACEHOLDER: Client Name]</span>
+                <span class="testimonial__role">[PLACEHOLDER: Role, Organisation]</span>
+              </figcaption>
+            </figure>
+
+            <figure class="testimonial">
+              <blockquote class="testimonial__quote">
+                <p>&ldquo;[PLACEHOLDER: Client quote about business content and video ready to use straight away.]&rdquo;</p>
+              </blockquote>
+              <figcaption class="testimonial__meta">
+                <span class="testimonial__name">[PLACEHOLDER: Client Name]</span>
+                <span class="testimonial__role">[PLACEHOLDER: Role, Organisation]</span>
+              </figcaption>
+            </figure>
+
+            <figure class="testimonial">
+              <blockquote class="testimonial__quote">
+                <p>&ldquo;[PLACEHOLDER: Client quote about press photography and working with Michael on site.]&rdquo;</p>
+              </blockquote>
+              <figcaption class="testimonial__meta">
+                <span class="testimonial__name">[PLACEHOLDER: Client Name]</span>
+                <span class="testimonial__role">[PLACEHOLDER: Role, Organisation]</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. MY WORK (parallax + IntersectionObserver fade-up, 3 tiles from projects.js, "View more" button) -->
+      <section id="work" class="section section--work" aria-labelledby="work-title">
+        <div class="container">
+          <div class="work__parallax" data-parallax-work>
+            <div class="work__header reveal" data-reveal>
+              <h2 class="section__title" id="work-title">My Work</h2>
+              <p class="work__note">Selected commissions across Belfast, Dublin and London.</p>
+            </div>
+
+            <div class="work__grid reveal" data-reveal data-featured-projects>
+              <noscript>
+                <p class="work__fallback">Enable JavaScript to load featured projects from projects.js, or visit the <a href="work.html">Work page</a>.</p>
+              </noscript>
+            </div>
+
+            <div class="work__actions reveal" data-reveal>
+              <a class="btn-primary" href="work.html">View more</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FONT PREVIEW ONLY: inner page sample, filled from the first project in projects.js by font-preview.js -->
+      <section class="section preview-inner" aria-labelledby="preview-inner-title" data-preview-inner>
+        <div class="container">
+          <p class="preview-inner__label">Inner page sample: project page (from projects.js)</p>
+          <p class="preview-inner__kicker" data-preview-output></p>
+          <h2 class="preview-inner__title" id="preview-inner-title" data-preview-title>Project</h2>
+          <dl class="preview-inner__meta">
+            <div><dt>Client</dt><dd data-preview-client></dd></div>
+            <div><dt>Date</dt><dd data-preview-date></dd></div>
+            <div><dt>Output</dt><dd data-preview-output-meta></dd></div>
+          </dl>
+          <div class="services__layout">
+            <div class="services__intro">
+              <h3 class="section__title">Project summary</h3>
+              <p class="preview-inner__note" data-preview-placeholder-note hidden>PLACEHOLDER COPY - Final brief, deliverables and outcomes to be supplied by Michael.</p>
+            </div>
+            <ol class="services__list">
+              <li class="service-row">
+                <span class="service-row__num" aria-hidden="true">01</span>
+                <div class="service-row__body">
+                  <h4 class="service-row__title">Brief</h4>
+                  <p class="service-row__desc" data-preview-brief></p>
+                </div>
+              </li>
+              <li class="service-row">
+                <span class="service-row__num" aria-hidden="true">02</span>
+                <div class="service-row__body">
+                  <h4 class="service-row__title">Delivered</h4>
+                  <p class="service-row__desc" data-preview-delivered></p>
+                </div>
+              </li>
+              <li class="service-row">
+                <span class="service-row__num" aria-hidden="true">03</span>
+                <div class="service-row__body">
+                  <h4 class="service-row__title">Result</h4>
+                  <p class="service-row__desc" data-preview-result></p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <p><a class="link-arrow" href="project.html" data-preview-link>Open the full project page <span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </section>
+
+      <!-- 6. FOOTER (email, LinkedIn, copyright line) -->
+      <footer class="site-footer">
+        <div class="container">
+          <div class="site-footer__top">
+            <div class="site-footer__cta">
+              <p class="site-footer__heading">Available for commissions across Northern Ireland, Ireland and the UK.</p>
+              <a class="link-arrow" href="contact.html">Get in touch <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <ul class="site-footer__links">
+              <li><a href="mailto:michaelmorrissey.media@gmail.com">michaelmorrissey.media@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/michael-morrissey-b80735247/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__bottom">
+            <p class="site-footer__copy">&copy; <span data-year>2026</span> Michael Morrissey. All rights reserved.</p>
+            <p class="site-footer__location">Belfast, Northern Ireland</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- FONT PREVIEW LABEL (MM-FONT-01): not part of the live site -->
+  <aside class="font-preview-bar" aria-label="Font preview">
+    <div class="font-preview-bar__inner">
+      <p class="font-preview-bar__label">FONT PREVIEW 2 of 3: Geist</p>
+      <ul class="font-preview-bar__links">
+        <li><a href="font-preview-inter.html">Inter</a></li>
+        <li><a href="font-preview-geist.html" aria-current="page">Geist</a></li>
+        <li><a href="font-preview-satoshi.html">Satoshi</a></li>
+        <li><a href="font-preview.html">All previews</a></li>
+        <li><a href="index.html">Live homepage</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+  <script src="font-preview.js"></script>
+</body>
+</html>
